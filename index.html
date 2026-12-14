@@ -232,10 +232,11 @@ const CARDS = [
 <p><b>3 Stadtstaaten:</b> Berlin, Hamburg und Bremen sind Stadt und Bundesland zugleich.</p>
 <ul><li>Größtes Land (Fläche): <b>Bayern</b></li><li>Meiste Einwohner: <b>Nordrhein-Westfalen</b> (rund 18 Millionen)</li><li>Kleinstes Land: <b>Bremen</b></li><li>Kleinstes Flächenland (kein Stadtstaat): <b>Saarland</b></li></ul>
 <p class="note">🤓 Seit der Wiedervereinigung 1990 gibt es 16 Länder. Damals kamen 5 „neue“ Länder dazu: Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen. Berlin wurde wieder eine Stadt.</p>` },
+{ t:"Karte: alle 16 Länder", b:`<a href="karte.png" target="_blank" rel="noopener"><img class="map" src="karte.png" alt="Karte der 16 Bundesländer mit Hauptstädten"></a><p class="note">Tippe auf die Karte, um sie groß zu öffnen.</p><ul><li><b>Roter Punkt</b> – Landeshauptstadt, <b>roter Stern</b> – Bundeshauptstadt Berlin.</li><li><b>Orange</b> – die 3 Stadtstaaten Berlin, Hamburg und Bremen. Zu Bremen gehört auch <b>Bremerhaven</b> an der Nordsee.</li><li>Achte auf die <b>Nachbarn</b>: Wiesbaden und Mainz liegen direkt gegenüber am Rhein, Potsdam direkt neben Berlin.</li></ul>` },
 card("Schleswig-Holstein","Kiel",[
  "Das nördlichste Bundesland – es liegt zwischen <b>Nordsee</b> und <b>Ostsee</b> und grenzt an <b>Dänemark</b>.",
  "Bei der <b>Kieler Woche</b> treffen sich jedes Jahr im Juni Segler aus aller Welt – laut Veranstalter das größte Segelevent der Welt.",
- "Der <b>Nord-Ostsee-Kanal</b> endet in Kiel. Er gilt als meistbefahrene künstliche Wasserstraße der Welt.",
+ "Der <b>Nord-Ostsee-Kanal</b> endet in Kiel. Er gilt als meistbefahrene künstliche Wasserstraße für Seeschiffe der Welt.",
  "Auch die Hochseeinsel <b>Helgoland</b> gehört zu Schleswig-Holstein."]),
 card("Hamburg","Hamburg (Stadtstaat)",[
  "Zweitgrößte Stadt Deutschlands nach Berlin.",
@@ -314,14 +315,14 @@ card("Bayern","München",[
 ];
 
 const UNITS = [
- { title:"Überblick", cards:[0], qs:[
+ { title:"Überblick", cards:[0,1], qs:[
   {type:"single", q:"Wie viele Bundesländer hat Deutschland?", options:[{t:"12",ok:0},{t:"16",ok:1},{t:"20",ok:0}], tip:"16 Länder – seit der Wiedervereinigung 1990."},
   {type:"multi", q:"Welche Bundesländer sind Stadtstaaten? Tippe alle an.", options:[{t:"Berlin",ok:1},{t:"Hamburg",ok:1},{t:"Bremen",ok:1},{t:"München",ok:0},{t:"Köln",ok:0}], tip:"Berlin, Hamburg und Bremen. München und Köln sind Städte, aber keine Bundesländer."},
   {type:"single", q:"Welches Bundesland ist das größte (Fläche)?", options:[{t:"Niedersachsen",ok:0},{t:"Bayern",ok:1},{t:"Nordrhein-Westfalen",ok:0}], tip:"Bayern ist das größte. Niedersachsen ist Nummer 2."},
   {type:"single", q:"In welchem Bundesland wohnen die meisten Menschen?", options:[{t:"Bayern",ok:0},{t:"Berlin",ok:0},{t:"Nordrhein-Westfalen",ok:1}], tip:"NRW – rund 18 Millionen Menschen."},
   {type:"single", q:"Welches ist das kleinste Bundesland?", options:[{t:"Bremen",ok:1},{t:"Saarland",ok:0},{t:"Hamburg",ok:0}], tip:"Bremen. Das kleinste Flächenland (kein Stadtstaat) ist das Saarland."}]},
 
- { title:"Der Norden", cards:[1,2,3,4,5], qs:[
+ { title:"Der Norden", cards:[2,3,4,5,6], qs:[
   {type:"single", q:"Was ist die Hauptstadt von Schleswig-Holstein?", options:[{t:"Lübeck",ok:0},{t:"Kiel",ok:1},{t:"Flensburg",ok:0}], tip:"Kiel – bekannt durch die Kieler Woche."},
   {type:"single", q:"Was ist die Hauptstadt von Niedersachsen?", options:[{t:"Hannover",ok:1},{t:"Braunschweig",ok:0},{t:"Wolfsburg",ok:0}], tip:"Hannover. In Wolfsburg sitzt VW."},
   {type:"single", q:"Was ist die Hauptstadt von Mecklenburg-Vorpommern?", options:[{t:"Rostock",ok:0},{t:"Schwerin",ok:1},{t:"Greifswald",ok:0}], tip:"Schwerin – die kleinste Landeshauptstadt, mit Schloss auf einer Insel."},
@@ -329,7 +330,7 @@ const UNITS = [
   {type:"single", q:"Welches Bundesland grenzt an Dänemark?", options:[{t:"Niedersachsen",ok:0},{t:"Mecklenburg-Vorpommern",ok:0},{t:"Schleswig-Holstein",ok:1}], tip:"Schleswig-Holstein – ganz im Norden."},
   {type:"inputs", q:"Schreib die Hauptstadt.", rows:[{pre:"Schleswig-Holstein:",ans:["Kiel"],text:1},{pre:"Niedersachsen:",ans:["Hannover"],text:1},{pre:"Mecklenburg-Vorpommern:",ans:["Schwerin"],text:1}], tip:"Kiel, Hannover, Schwerin."}]},
 
- { title:"Der Osten", cards:[6,7,8,9,10], qs:[
+ { title:"Der Osten", cards:[7,8,9,10,11], qs:[
   {type:"single", q:"Was ist die Hauptstadt von Brandenburg?", options:[{t:"Brandenburg an der Havel",ok:0},{t:"Potsdam",ok:1},{t:"Cottbus",ok:0}], tip:"Potsdam – mit Schloss Sanssouci."},
   {type:"single", q:"Wo steht das Brandenburger Tor?", options:[{t:"in Berlin",ok:1},{t:"in Potsdam",ok:0},{t:"in Brandenburg an der Havel",ok:0}], tip:"Falle! Es steht in Berlin."},
   {type:"single", q:"Was ist die Hauptstadt von Sachsen?", options:[{t:"Leipzig",ok:0},{t:"Chemnitz",ok:0},{t:"Dresden",ok:1}], tip:"Dresden – „Elbflorenz“ mit der Frauenkirche."},
@@ -337,7 +338,7 @@ const UNITS = [
   {type:"single", q:"Was ist die Hauptstadt von Thüringen?", options:[{t:"Weimar",ok:0},{t:"Erfurt",ok:1},{t:"Jena",ok:0}], tip:"Erfurt – mit der Krämerbrücke."},
   {type:"inputs", q:"Schreib die Hauptstadt.", rows:[{pre:"Brandenburg:",ans:["Potsdam"],text:1},{pre:"Sachsen:",ans:["Dresden"],text:1},{pre:"Sachsen-Anhalt:",ans:["Magdeburg"],text:1},{pre:"Thüringen:",ans:["Erfurt"],text:1}], tip:"Potsdam, Dresden, Magdeburg, Erfurt."}]},
 
- { title:"Der Westen", cards:[11,12,13,14], qs:[
+ { title:"Der Westen", cards:[12,13,14,15], qs:[
   {type:"single", q:"Was ist die Hauptstadt von Nordrhein-Westfalen?", options:[{t:"Köln",ok:0},{t:"Düsseldorf",ok:1},{t:"Dortmund",ok:0}], tip:"Falle! Köln ist größer, Hauptstadt ist Düsseldorf."},
   {type:"single", q:"Was ist die Hauptstadt von Hessen?", options:[{t:"Frankfurt am Main",ok:0},{t:"Kassel",ok:0},{t:"Wiesbaden",ok:1}], tip:"Falle! Frankfurt ist größer, Hauptstadt ist Wiesbaden."},
   {type:"single", q:"Was ist die Hauptstadt von Rheinland-Pfalz?", options:[{t:"Mainz",ok:1},{t:"Koblenz",ok:0},{t:"Trier",ok:0}], tip:"Mainz – Gutenbergs Stadt, Wiesbaden gegenüber."},
@@ -345,14 +346,14 @@ const UNITS = [
   {type:"single", q:"Welche zwei Landeshauptstädte liegen sich am Rhein direkt gegenüber?", options:[{t:"Mainz und Wiesbaden",ok:1},{t:"Köln und Düsseldorf",ok:0},{t:"Bonn und Koblenz",ok:0}], tip:"Mainz (Rheinland-Pfalz) und Wiesbaden (Hessen)."},
   {type:"inputs", q:"Schreib die Hauptstadt.", rows:[{pre:"Nordrhein-Westfalen:",ans:["Düsseldorf"],text:1},{pre:"Hessen:",ans:["Wiesbaden"],text:1},{pre:"Rheinland-Pfalz:",ans:["Mainz"],text:1},{pre:"Saarland:",ans:["Saarbrücken"],text:1}], tip:"Düsseldorf, Wiesbaden, Mainz, Saarbrücken."}]},
 
- { title:"Der Süden", cards:[15,16], qs:[
+ { title:"Der Süden", cards:[16,17], qs:[
   {type:"single", q:"Was ist die Hauptstadt von Bayern?", options:[{t:"Nürnberg",ok:0},{t:"München",ok:1},{t:"Augsburg",ok:0}], tip:"München – mit dem Oktoberfest."},
   {type:"single", q:"Was ist die Hauptstadt von Baden-Württemberg?", options:[{t:"Stuttgart",ok:1},{t:"Karlsruhe",ok:0},{t:"Freiburg",ok:0}], tip:"Stuttgart – Stadt von Mercedes-Benz und Porsche."},
   {type:"single", q:"Wie heißt der höchste Berg Deutschlands?", options:[{t:"Brocken",ok:0},{t:"Feldberg",ok:0},{t:"Zugspitze",ok:1}], tip:"Zugspitze, 2.962 m, in Bayern."},
   {type:"single", q:"Wo baute Carl Benz 1886 das erste Auto mit Benzinmotor?", options:[{t:"in Mannheim (Baden-Württemberg)",ok:1},{t:"in München (Bayern)",ok:0},{t:"in Wolfsburg (Niedersachsen)",ok:0}], tip:"In Mannheim, Baden-Württemberg."},
   {type:"inputs", q:"Schreib die Hauptstadt.", rows:[{pre:"Bayern:",ans:["München"],text:1},{pre:"Baden-Württemberg:",ans:["Stuttgart"],text:1}], tip:"München und Stuttgart."}]},
 
- { title:"Spannende Fakten", cards:[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], qs:[
+ { title:"Spannende Fakten", cards:[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17], qs:[
   {type:"match", q:"Wo steht das? Ordne das Bauwerk dem Bundesland zu.",
    terms:["Kölner Dom","Schloss Neuschwanstein","Elbphilharmonie","Brandenburger Tor","Frauenkirche Dresden","Wartburg"],
    descs:["Berlin","Thüringen","Nordrhein-Westfalen","Sachsen","Hamburg","Bayern"], answer:["C","F","E","A","D","B"],
@@ -368,7 +369,7 @@ const UNITS = [
   {type:"single", q:"Welches Land grenzt an Frankreich und Luxemburg?", options:[{t:"Saarland",ok:1},{t:"Sachsen",ok:0},{t:"Bremen",ok:0}], tip:"Das Saarland – viele Saarländer sprechen auch Französisch."},
   {type:"single", q:"Wofür ist Meißen in Sachsen berühmt?", options:[{t:"für Porzellan",ok:1},{t:"für Kuckucksuhren",ok:0},{t:"für Marzipan",ok:0}], tip:"1710 entstand dort die erste Porzellan-Manufaktur Europas. Kuckucksuhren kommen aus dem Schwarzwald."}]},
 
- { title:"Alle 16 zuordnen", cards:[17], qs:[
+ { title:"Alle 16 zuordnen", cards:[18], qs:[
   {type:"match", q:"Ordne die Hauptstädte zu (Norden und Osten).",
    terms:["Schleswig-Holstein","Niedersachsen","Mecklenburg-Vorpommern","Bremen","Brandenburg","Sachsen","Sachsen-Anhalt","Thüringen"],
    descs:["Magdeburg","Kiel","Erfurt","Potsdam","Schwerin","Bremen","Dresden","Hannover"], answer:["B","H","E","F","D","G","A","C"],
